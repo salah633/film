@@ -1,0 +1,29 @@
+div {
+    display: flex;
+    flex-shrink: 1;
+    flex-direction: column;
+}
+
+.div {
+    background-color: #7fffd4;
+    text-align: center;
+    text-overflow: ellipsis;
+}
+
+.div .pra h1 {
+    background-color: blue;
+    text-align: center;
+}
+
+.watch {
+    text-align: left;
+    align-items: center;
+    width: 100%;
+}
+
+p {
+    text-decoration: dotted;
+    font-size: medium;
+    font-style: initial;
+    font-weight: 200;
+}
